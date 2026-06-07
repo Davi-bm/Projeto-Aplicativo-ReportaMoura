@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ReportaMoura</string>
+    <string name="content_desc_app_icon">Ícone do Aplicativo</string>
+    <string name="btn_registrar_ocorrencia">Registrar Ocorrência</string>
+    <string name="btn_visualizar_ocorrencias">Visualizar Ocorrências</string>
+
+    <string name="hint_titulo">Título da Ocorrência</string>
+    <string name="hint_descricao">Descrição da Ocorrência</string>
+    <string name="btn_foto">Tirar ou Selecionar Foto</string>
+    <string name="btn_enviar">Enviar Ocorrência</string>
+    <string name="msg_sucesso">Ocorrência enviada com sucesso!</string>
+    <string name="msg_erro_foto">Erro ao processar imagem.</string>
+    <string name="msg_erro_envio">Erro ao enviar ocorrência.</string>
+    <string name="msg_permissao_negada">Permissão necessária negada.</string>
+    <string name="title_visualizar">Visualizar Ocorrências</string>
+    <string name="label_filtrar_status">Filtrar por Status:</string>
+    <string name="label_ordenar">Ordenar por Data:</string>
+    <string name="status_todos">Todos</string>
+    <string name="status_pendente">Pendente</string>
+    <string name="status_em_andamento">Em andamento</string>
+    <string name="status_concluida">Concluída</string>
+    <string name="ordem_crescente">Crescente</string>
+    <string name="ordem_decrescente">Decrescente</string>
+    <string name="desc_img_ocorrencia">Imagem da ocorrência</string>
+    <string name="desc_mapa">Ver no mapa</string>
+</resources>
